@@ -1,0 +1,52 @@
+### 1. **-AR Verbs**
+   Examples: *hablar* (to speak), *estudiar* (to study), *trabajar* (to work)
+
+   For the present tense, drop **-ar** and add these endings:
+
+   | Pronoun | Ending | Example: *hablar* (to speak) |
+   | ------- | ------ | ---------------------------- |
+   | yo      | -o     | **hablo** (I speak)          |
+   | tú      | -as    | **hablas** (you speak)       |
+   | él/ella | -a     | **habla** (he/she speaks)    |
+   | nosotros| -amos  | **hablamos** (we speak)      |
+   | vosotros| -áis   | **habláis** (you all speak)  |
+   | ellos   | -an    | **hablan** (they speak)      |
+
+---
+
+### 2. **-ER Verbs**
+   Examples: *comer* (to eat), *leer* (to read), *correr* (to run)
+
+   For the present tense, drop **-er** and add these endings:
+
+   | Pronoun | Ending | Example: *comer* (to eat)    |
+   | ------- | ------ | ---------------------------- |
+   | yo      | -o     | **como** (I eat)             |
+   | tú      | -es    | **comes** (you eat)          |
+   | él/ella | -e     | **come** (he/she eats)       |
+   | nosotros| -emos  | **comemos** (we eat)         |
+   | vosotros| -éis   | **coméis** (you all eat)     |
+   | ellos   | -en    | **comen** (they eat)         |
+
+---
+
+### 3. **-IR Verbs**
+   Examples: *vivir* (to live), *escribir* (to write), *abrir* (to open)
+
+   For the present tense, drop **-ir** and add these endings:
+
+   | Pronoun | Ending | Example: *vivir* (to live)   |
+   | ------- | ------ | ---------------------------- |
+   | yo      | -o     | **vivo** (I live)            |
+   | tú      | -es    | **vives** (you live)         |
+   | él/ella | -e     | **vive** (he/she lives)      |
+   | nosotros| -imos  | **vivimos** (we live)        |
+   | vosotros| -ís    | **vivís** (you all live)     |
+   | ellos   | -en    | **viven** (they live)        |
+
+---
+
+### Key Differences
+   - Notice that **-er** and **-ir** verbs share almost all endings except in **nosotros** and **vosotros** forms:
+     - For **-er verbs**: nosotros = **-emos**, vosotros = **-éis**
+     - For **-ir verbs**: nosotros = **-imos**, vosotros = **-ís**
