@@ -1,8 +1,8 @@
 **Exercise 4**
 
 _10-30-2024_
-1. [ x ] Lost homres son de Espania
-2. [ x ] Hay cuatro chickos y siet chickas de dinemarca
+1. [x] Lost homres son de Espania
+2. [x] Hay cuatro chickos y siet chickas de dinemarca
 3. [ ] Los perros están en el centro de la calle
 4. [ ] Hay unos ninos tambien
 5. [ ] Donde hay puertas blancas
