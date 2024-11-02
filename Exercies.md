@@ -13,6 +13,7 @@ _2024-10-30_
 10. [x] La biciclata es azul y el carro es nergo
 
 **Exercise 5**
+
 _2024-11-02_
 1. [ ] El hotel es blanco y tiene nueve ventanas.
 2. [ ] Hay también una familia con seis perros.
