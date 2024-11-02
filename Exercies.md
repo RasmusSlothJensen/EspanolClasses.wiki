@@ -21,6 +21,6 @@ _2024-11-02_
 5. [ ] Delante de la tienda hay muchos coches.
 6. [ ] Hay mucha gente en la plaza hoy.
 7. [ ] Ana está enferma, por eso está en casa. _In Spanish, "en casa" is often used without the possessive pronoun when referring to someone's own home, so "en casa" is sufficient to mean "at home."_
-8. [ ] Que hay un supermercado por aquí?
+8. [ ] (Que) hay un supermercado por aquí?
 9. [ ] No hay muchas ventanas en el edificio rojo.
 10. [ ] La posada está detrás de la iglesia.
