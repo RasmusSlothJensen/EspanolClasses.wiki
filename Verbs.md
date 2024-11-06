@@ -50,3 +50,26 @@
    - Notice that **-er** and **-ir** verbs share almost all endings except in **nosotros** and **vosotros** forms:
      - For **-er verbs**: nosotros = **-emos**, vosotros = **-éis**
      - For **-ir verbs**: nosotros = **-imos**, vosotros = **-ís**
+
+Pasttense
+You're very close, but it looks like you mixed up some of the forms of **haber** in the present tense. Here’s the correct conjugation of **haber** in the **present tense**, which is often used as an auxiliary verb to form the present perfect (like "has" or "have" in English).
+
+### Present Tense of *Haber*
+
+| Pronoun         | Conjugation |
+|-----------------|-------------|
+| Yo              | he          |
+| Tú              | has         |
+| Él/Ella/Usted   | ha          |
+| Nosotros/as     | hemos       |
+| Vosotros/as     | habéis      |
+| Ellos/Ellas/Ustedes | han       |
+
+For example:
+- *Yo he comido.* (I have eaten.)
+- *Tú has hablado.* (You have spoken.)
+- *Nosotros hemos visto la película.* (We have seen the movie.)
+
+**Note:** *Habéis* has an accent on the "e."
+
+Let me know if you'd like to practice with this form by making sentences!
