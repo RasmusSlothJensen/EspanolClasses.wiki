@@ -73,3 +73,27 @@ For example:
 **Note:** *Habéis* has an accent on the "e."
 
 Let me know if you'd like to practice with this form by making sentences!
+
+¡Claro! Let's go over the conjugation for the verb **ir** (to go) in the **present tense**. This is an **irregular** verb, so its forms don’t follow a typical pattern.
+
+### Present Tense of *Ir*
+
+| Pronoun         | Conjugation |
+|-----------------|-------------|
+| Yo              | voy         |
+| Tú              | vas         |
+| Él/Ella/Usted   | va          |
+| Nosotros/as     | vamos       |
+| Vosotros/as     | vais        |
+| Ellos/Ellas/Ustedes | van       |
+
+---
+
+**Examples**:
+- *Yo voy al supermercado.* (I go to the supermarket.)
+- *¿Tú vas a la escuela todos los días?* (Do you go to school every day?)
+- *Nosotros vamos al parque los fines de semana.* (We go to the park on weekends.)
+
+---
+
+If you'd like to try making some sentences with *ir* in the present tense, feel free to share them with me!
