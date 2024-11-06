@@ -1,7 +1,3 @@
-Here’s a refined and more structured format for the information:
-
----
-
 ## Conjugation of Spanish Verbs by Ending
 
 ### 1. **-AR Verbs**
