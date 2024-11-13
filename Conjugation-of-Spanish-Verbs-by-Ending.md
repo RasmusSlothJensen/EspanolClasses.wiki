@@ -92,7 +92,24 @@ The verb **haber** is used in the present perfect tense, often translated as "ha
 - *Yo voy al supermercado.* (I go to the supermarket.)
 - *¿Tú vas a la escuela todos los días?* (Do you go to school every day?)
 - *Nosotros vamos al parque los fines de semana.* (We go to the park on weekends.)
+¡Por supuesto! Here’s a table with the conjugation of **poder** in the present tense, focusing on **puedo** and including all the forms for reference.
 
----
+| **Subject**       | **Conjugation** | **Meaning**                 |
+|-------------------|-----------------|-----------------------------|
+| **Yo**           | puedo           | I can                       |
+| **Tú**           | puedes          | You can (informal)          |
+| **Él/Ella/Usted**| puede           | He/She/You (formal) can     |
+| **Nosotros/as**  | podemos         | We can                      |
+| **Vosotros/as**  | podéis          | You all can (informal, Spain)|
+| **Ellos/Ellas/Ustedes** | pueden | They/You all can           |
 
-Feel free to try making sentences with these verbs to practice!
+### Example Phrases Using "Puedo"
+| **Phrase**                  | **Translation**               |
+|-----------------------------|-------------------------------|
+| Puedo bailar salsa.         | I can dance salsa.           |
+| Puedo ayudar con la cena.   | I can help with dinner.      |
+| Puedo aprender español.     | I can learn Spanish.         |
+| ¿Puedo usar tu teléfono?    | Can I use your phone?        |
+| ¿Puedo entrar?              | Can I come in?               |
+
+Let me know if you'd like help with more phrases or if you’d like to practice using "puedo" in sentences!
