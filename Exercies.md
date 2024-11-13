@@ -30,13 +30,13 @@ _2024-11-02_
 Exercise 5
 
 _2024-11-13_
-1. Mi hermano se llama Juan y vive en Madrid.
-2. Tengo una foto de una familia delante de la Plaza Mayor.
-3. Hay tres mesas y más de ocho sillas.
-4. Ana tiene muchos gatos rojos en casa.
-5. Las chicas no están en casa hoy; ellas están en la escuela todo el día.
-6. Los hombres se llaman Carlos y Juan.
-7. Compro cuatro botellas de vino rosado y medio kilo de uvas.
-8. Hay una tienda de verduras y frutas en esta calle.
-9. Se puede comprar queso y gambas cerca de aquí?
-10. Dónde está el niño que vive en el edificio grande?
+1. [ ] Mi hermano se llama Juan y vive en Madrid.
+2. [ ] Tengo una foto de una familia delante de la Plaza Mayor.
+3. [ ] Hay tres mesas y más de ocho sillas.
+4. [ ] Ana tiene muchos gatos rojos en casa.
+5. [ ] Las chicas no están en casa hoy; ellas están en la escuela todo el día.
+6. [ ] Los hombres se llaman Carlos y Juan.
+7. [ ] Compro cuatro botellas de vino rosado y medio kilo de uvas.
+8. [ ] Hay una tienda de verduras y frutas en esta calle.
+9. [ ] Se puede comprar queso y gambas cerca de aquí?
+10. [ ] Dónde está el niño que vive en el edificio grande?
