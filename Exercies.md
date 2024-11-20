@@ -40,3 +40,19 @@ _2024-11-13_
 8. [x] Hay una fruteria en esta calle.
 9. [x] Se puede comprar queso y gambas cerca de aquí?
 10. [x] Dónde está el niño que vive en el edificio grande?
+
+_2024_11_20_
+1. [ ] Buenas tardes, hace sol hoy, pero llueve en Madrid.
+2. [ ] Me llamo Ana y mi hermana se llama Olga.
+3. [ ] Tienen dos habitaciones con vista a la playa / Tienen dos habitaciones con vista por la playa
+
+     > Using "a la playa" is natural and correct when describing a view of the beach. "Vista por la playa" sounds odd in Spanish because "por" usually means "through," "because of," or "via," and doesn’t match how we describe scenic views.
+4. [ ] Ha habido muchas bicicletas delante de la tienda hoy
+5. [ ] Ambas familias estan en la plaza hoy
+6. [ ] Voy en autobús a Barcelona a las 11
+7. [ ] Juan y Carlos son amigos y han comprado una casa en Alicante.
+8. [ ] La dentista vive en una casa pequeña en la esquina
+9. [ ] Cada semana voy en bicicleta 5 kilómetros a mi trabajo
+10. [ ] María coge el tren desde Barcelona esta tarde.
+
+
