@@ -55,4 +55,14 @@ _2024_11_20_
 9. [x] Cada semana voy en bicicleta cinco kilómetros a mi trabajo
 10. [x] María coge el tren desde Barcelona esta tarde. / María va en tren desde Barcelona esta tarde.
 
-
+_2024_11_27_
+1. [ ] Ana tiene un hermano y una hermana en Madrid.
+2. [ ] La carnicería está en la casa detrás de la iglesia.
+3. [ ] Mi madre es dentista y vive en la casa blanca.
+4. [ ] La puerta de la posada está abierta a las 10 hoy.
+5. [ ] ¿Cómo se llama el hotel que está al lado de la plaza?
+6. [ ] No lo sé, pero creo que está cerca.
+7. [ ] Lo siento, ¿sabes dónde se compran botones y huevos?
+8. [ ] Hay demasiada leche en la taza a la izquierda.
+9. [ ] La chica en el coche es la novia de mi tío.
+10. [ ] El restaurante tiene cerveza gratis esta tarde a las dos.
